@@ -1050,6 +1050,23 @@ body.modal-open { overflow: hidden; }
 
 /* ---------------- Misc ---------------- */
 
+/* About: plain text under the units, in a frame like the others. It sits
+   outside <main> so it shows even while the page boots or without JavaScript. */
+.about {
+  max-width: 1640px;
+  margin: 0 auto;
+  padding: 16px 16px 12px;
+}
+.about-text {
+  columns: 2 460px;
+  column-gap: 44px;
+  font-size: 16px;
+  line-height: 1.45;
+  color: #b9c3c0;
+}
+.about-text p { margin: 0 0 10px; break-inside: avoid; }
+.about-text b { font-weight: 700; color: var(--hud-text); }
+
 .foot {
   max-width: 1640px;
   margin: 0 auto;
